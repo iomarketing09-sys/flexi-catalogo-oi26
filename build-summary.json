@@ -1,9 +1,9 @@
 {
-  "inventory_variants": 94,
-  "inventory_models": 69,
-  "published_cards": 69,
-  "products_with_real_images": 89,
-  "referenced_image_paths": 604,
-  "unique_referenced_images": 550,
+  "inventory_variants": 110,
+  "inventory_models": 83,
+  "published_cards": 83,
+  "products_with_real_images": 87,
+  "referenced_image_paths": 593,
+  "unique_referenced_images": 539,
   "generated_images": 551
 }
